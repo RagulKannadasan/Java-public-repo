@@ -1,3 +1,3 @@
 # Java-public-repo
 A fresh java public repository for learning
-01.[basics]
+01. [Basics](basics)
